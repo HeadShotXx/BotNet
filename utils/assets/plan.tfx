@@ -1,0 +1,24 @@
+╔══════════════════════════════════════╗
+║           ACCOUNT DETAILS            ║
+╚══════════════════════════════════════╝
+
+  Username     : [username]
+  Rank         : [role]
+  VIP          : [vip]
+  Star         : [star] 
+  Expiry Days  : [expiry_days]
+  Expiry Date  : [expiry_date]
+  Current Date : [current_date]
+  Creation     : [creation_time]
+
+  Total Attacks: [total_attacks]
+  Last Attack  : [last_attack]
+  Daily Limit  : [daily_limit]/[daily_remaining]
+
+  Concurrent   : [concurrent]
+  Cooldown     : [cooldown]
+  Spam Bypass  : [spam_bypass]
+  Max Time     : [max_time]s
+  Theme        : [theme]
+
+══════════════════════════════════════

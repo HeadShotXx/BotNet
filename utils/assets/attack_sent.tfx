@@ -1,0 +1,13 @@
+
+[Attack Sent]
+
+ • Target     : < [target] >
+ • Port       : < [port] >
+ • Time       : < [time] >
+ • Method     : < [method] >
+ • Country    : < [target_country] >
+ • City       : < [target_city] >
+ • Region     : < [target_region] >
+ • Target Asn : < [target_asn]
+ • Target Isp : < [target_isp] >
+

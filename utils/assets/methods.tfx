@@ -1,0 +1,13 @@
+
+ [METHODS L4]
+ • TCPFLOOD <ip> <port> <time>
+ • SYNFLOOD <ip> <port > <time>
+ • ACKFLOOD <ip> <port > <time>
+ • GREFLOOD <ip> <port > <time>
+ • UDPFLOOD <ip> <port> <time>
+ • DNSFLOOD <ip> <port > <time>
+
+ [METHODS L7]
+ • HTTPFLOOD <url> <port> <time>
+ • HTTPSFLOOD <url> <port> <time>
+
