@@ -1,0 +1,68 @@
+{
+  "UDPFLOOD": {
+    "default_port": 80,
+    "target_format": "ip",
+    "min_time": 10,
+    "max_time": 300,
+    "pps": 1000000,
+    "thread_count": 15,
+    "star": true,
+    "vip": true,
+    "user": false
+  },
+  "DNSFLOOD": {
+    "default_port": 80,
+    "target_format": "ip",
+    "min_time": 10,
+    "max_time": 300,
+    "pps": 1000,
+    "thread_count": 15,
+    "star": true,
+    "vip": true,
+    "user": false
+  },
+  "TCPFLOOD": {
+    "default_port": 443,
+    "target_format": "ip",
+    "min_time": 10,
+    "max_time": 300,
+    "pps": 0,
+    "thread_count": 15,
+    "star": true,
+    "vip": false,
+    "user": false
+  },
+  "ACKFLOOD": {
+    "default_port": 53,
+    "target_format": "ip",
+    "min_time": 10,
+    "max_time": 300,
+    "pps": 0,
+    "thread_count": 15,
+    "star": true,
+    "vip": true,
+    "user": true
+  },
+  "SYNFLOOD": {
+    "default_port": 80,
+    "target_format": "ip",
+    "min_time": 10,
+    "max_time": 240,
+    "pps": 0,
+    "thread_count": 15,
+    "star": true,
+    "vip": true,
+    "user": true
+  },
+  "GREFLOOD": {
+    "default_port": 53,
+    "target_format": "ip",
+    "min_time": 5,
+    "max_time": 180,
+    "pps": 0,
+    "thread_count": 15,
+    "star": true,
+    "vip": true,
+    "user": true
+  }
+}
