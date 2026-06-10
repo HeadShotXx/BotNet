@@ -1,0 +1,25 @@
+
+ Moderation
+   • ban
+   • kick
+
+ Account
+   • create_account
+   • delete_account
+   • set_nick
+
+ Permissions
+   • set_role
+   • set_vip
+   • set_star
+
+ Limits
+   • set_spambypass
+   • set_concurrent
+
+ Time
+   • set_day
+   • set_time
+   • add_day
+   • add_day_all
+
