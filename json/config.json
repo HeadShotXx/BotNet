@@ -1,0 +1,12 @@
+{
+    "ssh_port": 2222,
+    "tcp_port": 8080,
+    "api_port": 5000,
+    "title_template": "ttnet :: user: {user} - bots: {bots} - user: {user} - slots: {ongoing}/{max_attack} - limit: {daily_remaining}",
+    "title_update_interval": 3,
+    "max_attack": 5,
+    "captcha": true,
+    "logging": true,
+    "template_anim": true,
+    "template_anim_speed": 0.02
+}
