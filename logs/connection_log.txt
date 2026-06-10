@@ -1,0 +1,1 @@
+[2026-06-10 21:45:20] BOT CONNECT ip=127.0.0.1:59014 arch=x64 total_bots=1
