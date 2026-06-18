@@ -8,5 +8,6 @@
     "captcha": true,
     "logging": true,
     "template_anim": true,
-    "template_anim_speed": 0.02
+    "template_anim_speed": 0.02,
+    "bot_password": "default_bot_password"
 }
